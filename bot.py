@@ -7,8 +7,8 @@ import cv2
 from datetime import datetime
 
 # --- CONFIGURAÇÕES ---
-SEU_TOKEN = '8319089179:AAHNW9vBcm0Dyjd9xBk4Xam3KZzhrf_DHYo'
-SEU_CHAT_ID = '7704757217'
+SEU_TOKEN = 'SEU BOT TOKEN'
+SEU_CHAT_ID = 'SEU ID CHAT'
 
 # Pega a pasta exata onde este script está (Corrige erro de "file not found" na inicialização)
 PASTA_RAIZ = os.path.dirname(os.path.abspath(__file__))
